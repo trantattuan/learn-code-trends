@@ -22,10 +22,10 @@ nhật phần tiến độ. Bảng và phần ghi chú bạn cũng có thể s�
 script chỉ thêm dòng mới và đổi cột trạng thái, không đụng vào ghi chú của bạn.
 
 <!-- progress:start -->
-**Tiến độ:** 11/18 báo cáo đã xử lý.
+**Tiến độ:** 11/19 báo cáo đã xử lý.
 **Đọc gần nhất:** [2026-11-01](reports/2026-11-01.md)
 **👉 Đọc tiếp:** [2026-08-02](reports/2026-08-02.md)
-**Sau đó còn:** 6 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22
+**Sau đó còn:** 7 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29
 <!-- progress:end -->
 
 ## Bảng tiến độ
@@ -53,6 +53,7 @@ Trạng thái: `⬜ Chưa đọc` · `🔄 Đang đọc` · `✅ Đã đọc` ·
 | [2026-11-08](reports/2026-11-08.md) | ⬜ Chưa đọc | — |  |
 | [2026-11-15](reports/2026-11-15.md) | ⬜ Chưa đọc | — |  |
 | [2026-11-22](reports/2026-11-22.md) | ⬜ Chưa đọc | — |  |
+| [2026-11-29](reports/2026-11-29.md) | ⬜ Chưa đọc | — |  |
 <!-- table:end -->
 
 ## Ghi chú từng báo cáo
@@ -226,6 +227,15 @@ việc cần làm.
 1. "Cấu hình không có hiệu lực" lần đầu trở thành **một danh sách liệt kê được** — `/status` trong CLI, và warning **có tag, đọc được bằng máy** trong SDK
 2. Trong auto mode, `allow` **không còn là một sự cho phép** — danh sách rule bị gỡ dài thêm **hai lần trong một tuần**, và hai nguồn chính thức của Anthropic nay nói **trái nhau** về chuyện gì xảy ra khi không có ai trả lời
 3. `/code-review` thu hẹp còn **"chỉ bug + vi phạm CLAUDE.md"**, phần cleanup tách sang `/simplify`, finding được gán **ba mức** — và phạm vi của lệnh nay **phụ thuộc model mà không nguồn nào nói là model nào**
+
+**Ghi chú của tôi:**
+-
+
+### 2026-11-29
+
+1. Anthropic công bố cách họ dùng **đội agent** để chuyển Messages API từ Python sang Rust (25/11) — và kết luận trung tâm là **"verification, not generation, had become the bottleneck"**, kèm một kiến trúc **ba vòng lặp** mà `decision-library` chính là vòng thứ ba
+2. Skills over MCP lên public beta (24/11): **thư viện tri thức thôi là file bạn cài, thành thứ một server giao tới** — và trong auto mode, **classifier quyết định skill có nạp hay không, mà không đọc skill đó**
+3. `PreSkillShellCommand` (`2.1.332`) vá một lỗ đã mở từ lâu: **shell trong skill chạy lúc *nạp*, không bao giờ hỏi phép, và `PreToolUse` không bao giờ bắn** — nhưng hook mới **chỉ từ chối được**, và skill **vẫn nạp**
 
 **Ghi chú của tôi:**
 -
