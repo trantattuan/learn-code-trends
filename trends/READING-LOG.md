@@ -22,10 +22,10 @@ nhật phần tiến độ. Bảng và phần ghi chú bạn cũng có thể s�
 script chỉ thêm dòng mới và đổi cột trạng thái, không đụng vào ghi chú của bạn.
 
 <!-- progress:start -->
-**Tiến độ:** 11/19 báo cáo đã xử lý.
+**Tiến độ:** 11/20 báo cáo đã xử lý.
 **Đọc gần nhất:** [2026-11-01](reports/2026-11-01.md)
 **👉 Đọc tiếp:** [2026-08-02](reports/2026-08-02.md)
-**Sau đó còn:** 7 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29
+**Sau đó còn:** 8 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06
 <!-- progress:end -->
 
 ## Bảng tiến độ
@@ -54,6 +54,7 @@ Trạng thái: `⬜ Chưa đọc` · `🔄 Đang đọc` · `✅ Đã đọc` ·
 | [2026-11-15](reports/2026-11-15.md) | ⬜ Chưa đọc | — |  |
 | [2026-11-22](reports/2026-11-22.md) | ⬜ Chưa đọc | — |  |
 | [2026-11-29](reports/2026-11-29.md) | ⬜ Chưa đọc | — |  |
+| [2026-12-06](reports/2026-12-06.md) | ⬜ Chưa đọc | — |  |
 <!-- table:end -->
 
 ## Ghi chú từng báo cáo
@@ -236,6 +237,15 @@ việc cần làm.
 1. Anthropic công bố cách họ dùng **đội agent** để chuyển Messages API từ Python sang Rust (25/11) — và kết luận trung tâm là **"verification, not generation, had become the bottleneck"**, kèm một kiến trúc **ba vòng lặp** mà `decision-library` chính là vòng thứ ba
 2. Skills over MCP lên public beta (24/11): **thư viện tri thức thôi là file bạn cài, thành thứ một server giao tới** — và trong auto mode, **classifier quyết định skill có nạp hay không, mà không đọc skill đó**
 3. `PreSkillShellCommand` (`2.1.332`) vá một lỗ đã mở từ lâu: **shell trong skill chạy lúc *nạp*, không bao giờ hỏi phép, và `PreToolUse` không bao giờ bắn** — nhưng hook mới **chỉ từ chối được**, và skill **vẫn nạp**
+
+**Ghi chú của tôi:**
+-
+
+### 2026-12-06
+
+1. `REVIEW.md` (`2.1.333`–`2.1.337`): thẩm quyền của một file hướng dẫn chuyển từ **file trên đĩa** sang **một nhánh git** — bản sao trong working tree bị **hạ cấp thành "code đang bị review"** — và **cả hai trang tài liệu chính thức đang nói sai** về chuyện này
+2. `claude code-review eval` — một bộ đo **chưa có trong changelog và chưa có trong tài liệu** đã ship trong `2.1.337`: nó dựng bộ test từ **bug thật trong lịch sử repo của bạn**, có **nhóm đối chứng**, có **tập test giữ riêng để bạn không tune lên nó**, và nó đo **sàn nhiễu** để nói thay đổi của bạn có hơn **ngẫu nhiên** hay không
+3. Cửa sổ auto-compact mặc định tụt từ **1M xuống ~400K** (`2.1.334`, đang rollout) — context dùng được của mọi phiên dài **co lại còn ~40%**, `-p` và SDK **cũng bị**, thước đo `used_percentage` **đổi mẫu số**, và thông báo chính thức duy nhất là **một post X**
 
 **Ghi chú của tôi:**
 -
