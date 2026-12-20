@@ -22,10 +22,10 @@ nhật phần tiến độ. Bảng và phần ghi chú bạn cũng có thể s�
 script chỉ thêm dòng mới và đổi cột trạng thái, không đụng vào ghi chú của bạn.
 
 <!-- progress:start -->
-**Tiến độ:** 11/21 báo cáo đã xử lý.
+**Tiến độ:** 11/22 báo cáo đã xử lý.
 **Đọc gần nhất:** [2026-11-01](reports/2026-11-01.md)
 **👉 Đọc tiếp:** [2026-08-02](reports/2026-08-02.md)
-**Sau đó còn:** 9 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06, 2026-12-13
+**Sau đó còn:** 10 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06, 2026-12-13, 2026-12-20
 <!-- progress:end -->
 
 ## Bảng tiến độ
@@ -56,6 +56,7 @@ Trạng thái: `⬜ Chưa đọc` · `🔄 Đang đọc` · `✅ Đã đọc` ·
 | [2026-11-29](reports/2026-11-29.md) | ⬜ Chưa đọc | — |  |
 | [2026-12-06](reports/2026-12-06.md) | ⬜ Chưa đọc | — |  |
 | [2026-12-13](reports/2026-12-13.md) | ⬜ Chưa đọc | — |  |
+| [2026-12-20](reports/2026-12-20.md) | ⬜ Chưa đọc | — |  |
 <!-- table:end -->
 
 ## Ghi chú từng báo cáo
@@ -256,6 +257,15 @@ việc cần làm.
 1. Async tools lên GA trên Messages API (09/12): một tool call thôi là **một cặp request–response**, thành **một call có vòng đời** — agent không còn phải ngồi đợi `npm test`
 2. Workload Authorization Grant (08/12): agent lần đầu có **danh tính của chính nó** thay vì mượn API key của người — và nó được nộp làm **IETF draft**, không phải feature riêng của Anthropic
 3. Classifier an toàn nay **tự đổi model của bạn**, và đổi **dính luôn tới hết hội thoại** — Opus 5.5 → Opus 5, Fable 5.2 → Fable 5.1; bật sẵn trong Claude Code, và nó đọc *mọi thứ agent đọc*
+
+**Ghi chú của tôi:**
+-
+
+### 2026-12-20
+
+1. MCP events lên public beta (15–16/12): thế giới bên ngoài lần đầu **mở được một lượt làm việc** của agent — và tài liệu nói thẳng nó chạy "với quyền hiện tại của bạn, trong lúc bạn đi vắng"
+2. Một lệnh nay **bị đẩy xuống nền bởi những thứ không liên quan gì đến nó** — và khi đó `PostToolUse` nhận **"empty success"**: tầng kiểm chứng mù đúng lúc nó cần nhìn nhất
+3. `MEMORY.md` bị **hạ cấp khỏi hàng "chỉ thị"** (`2.1.348`) — Anthropic làm đúng điều dữ liệu của chính họ nói từ 06/11, và cùng tuần vá ba lỗi cho thấy tầng nhớ **cũng chưa đáng tin như một kho**
 
 **Ghi chú của tôi:**
 -
