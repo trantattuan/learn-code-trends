@@ -22,10 +22,10 @@ nhật phần tiến độ. Bảng và phần ghi chú bạn cũng có thể s�
 script chỉ thêm dòng mới và đổi cột trạng thái, không đụng vào ghi chú của bạn.
 
 <!-- progress:start -->
-**Tiến độ:** 11/22 báo cáo đã xử lý.
+**Tiến độ:** 11/23 báo cáo đã xử lý.
 **Đọc gần nhất:** [2026-11-01](reports/2026-11-01.md)
 **👉 Đọc tiếp:** [2026-08-02](reports/2026-08-02.md)
-**Sau đó còn:** 10 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06, 2026-12-13, 2026-12-20
+**Sau đó còn:** 11 báo cáo — 2026-08-09, 2026-08-16, 2026-08-23, 2026-11-08, 2026-11-15, 2026-11-22, 2026-11-29, 2026-12-06, 2026-12-13, 2026-12-20, 2026-12-27
 <!-- progress:end -->
 
 ## Bảng tiến độ
@@ -57,6 +57,7 @@ Trạng thái: `⬜ Chưa đọc` · `🔄 Đang đọc` · `✅ Đã đọc` ·
 | [2026-12-06](reports/2026-12-06.md) | ⬜ Chưa đọc | — |  |
 | [2026-12-13](reports/2026-12-13.md) | ⬜ Chưa đọc | — |  |
 | [2026-12-20](reports/2026-12-20.md) | ⬜ Chưa đọc | — |  |
+| [2026-12-27](reports/2026-12-27.md) | ⬜ Chưa đọc | — |  |
 <!-- table:end -->
 
 ## Ghi chú từng báo cáo
@@ -266,6 +267,15 @@ việc cần làm.
 1. MCP events lên public beta (15–16/12): thế giới bên ngoài lần đầu **mở được một lượt làm việc** của agent — và tài liệu nói thẳng nó chạy "với quyền hiện tại của bạn, trong lúc bạn đi vắng"
 2. Một lệnh nay **bị đẩy xuống nền bởi những thứ không liên quan gì đến nó** — và khi đó `PostToolUse` nhận **"empty success"**: tầng kiểm chứng mù đúng lúc nó cần nhìn nhất
 3. `MEMORY.md` bị **hạ cấp khỏi hàng "chỉ thị"** (`2.1.348`) — Anthropic làm đúng điều dữ liệu của chính họ nói từ 06/11, và cùng tuần vá ba lỗi cho thấy tầng nhớ **cũng chưa đáng tin như một kho**
+
+**Ghi chú của tôi:**
+-
+
+### 2026-12-27
+
+1. Opus 5.6 / Sonnet 5.6 thành model mặc định (21/12) — giá không đổi, nhưng **mặc định mới của Opus đòi lưu dữ liệu 30 ngày**, `effort` và cửa sổ auto-compact bạn đã lưu **không theo sang**, và tắt thinking nay là **lỗi cứng**
+2. `/usage` Stats **đếm token cao gấp 2–3 lần** suốt nhiều tháng (vá ở `2.1.354`) — thước đo chi phí mà chính loạt báo cáo này khuyến nghị dùng **đã sai từ đầu**, sai **lệch nhau theo từng model**, và **những ngày đã xoá transcript thì sai vĩnh viễn**
+3. Tầng cô lập bằng git worktree — nền móng của mọi việc chạy agent song song — vừa được vá **bốn lỗi làm mất việc chưa commit** trong cùng một bản, và tài liệu chính thức xác nhận nó **chỉ coi "việc" là thứ git nhìn thấy**
 
 **Ghi chú của tôi:**
 -
